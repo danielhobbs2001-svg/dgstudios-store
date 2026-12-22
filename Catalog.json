@@ -1,0 +1,22 @@
+{
+  "CatalogVersion": "1.0.0",
+  "StoreName": "DG Studios Store",
+  "Apps": [
+    {
+      "AppID": "my_first_game",
+      "Title": "MY FIRST GAME",
+      "Version": "1.0.0",
+      "Description": "Replace this entry with your own game or app. Upload your .zip (or .exe) to GitHub Releases on danielhobbs2001-svg/dgstudios-store and paste the asset download link into DownloadURL.",
+      "Developer": "DG Studios",
+      "DownloadURL": "https://github.com/danielhobbs2001-svg/dgstudios-store/releases/download/v1.0.0/MyFirstGame_Win64.zip",
+      "ArchiveType": "zip",
+      "InstallSubfolder": "MyFirstGame",
+      "ExecutableRelativePath": "MyFirstGame.exe",
+      "LaunchArguments": "",
+      "TowerColorHex": "#33C3FF",
+      "PlaytimeSeconds": 0,
+      "SizeMB": 512,
+      "PreInstalled": false
+    }
+  ]
+}
